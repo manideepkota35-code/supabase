@@ -1,0 +1,6 @@
+streamlit
+QRCode
+gTTs
+UUID
+supabase
+pandas
